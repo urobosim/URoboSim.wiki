@@ -1,0 +1,1 @@
+clone URoboSim and other required Plugins into "ProjectFolder"/Plugins
